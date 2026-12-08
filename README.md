@@ -138,7 +138,7 @@ Minimal Kitty terminal configuration for X11.
 
 **Operating Systems**
 
-<img src="https://skillicons.dev/icons?i=arch,ubuntu,windows&perline=3" />
+<img src="https://skillicons.dev/icons?i=arch,ubuntu,windows,debian&perline=4" />
 
 <br><br>
 
