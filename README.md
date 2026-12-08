@@ -30,6 +30,8 @@ AI/ML Engineer
 ├── Machine Learning
 ├── Deep Learning
 ├── Python
+├── Rust
+├── RAG
 ├── Linux
 └── Open Source
 ```
