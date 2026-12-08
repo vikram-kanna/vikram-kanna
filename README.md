@@ -132,7 +132,7 @@ Minimal Kitty terminal configuration for X11.
 
 **AI / Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&perline=4" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,langchain&perline=4" />
 
 <br><br>
 
