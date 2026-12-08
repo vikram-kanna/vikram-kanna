@@ -52,7 +52,7 @@ Currently focused on strengthening my skills in **AI, ML, deep learning, and sof
 
 A practical machine-learning project that solves **[problem]** using **[approach]**.
 
-`Python``Rust` `PyTorch` `Pandas`
+`Python` `Rust` `PyTorch` `Pandas`
 **Result:** `add your actual metric`
 
 </td>
